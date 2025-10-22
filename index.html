@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Information Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="form-container">
+  <h2>Information Form</h2>
+  <form action="#" method="post">
+    
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Please your name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="youremail@gmail.com" required>
+
+    <label for="address">Address</label>
+    <input type="text" id="address" name="address" placeholder="Your full address" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="+371 123 456 78" required>
+
+    <label for="car">Car</label>
+      <select name="cars" id="cars">
+        <option value="volvo">Bmw</option>
+        <option value="saab">Aston Martin</option>
+        <option value="opel">Opel</option>
+        <option value="audi">Audi</option>
+     </select>
+
+    <label for="license">Driving License Number</label>
+    <input type="text" id="license" name="license" placeholder="License number" required>
+    <form>
+      <input type="checkbox" id="vehicle1" name="vehicle1" value="English">
+      <label for="vehicle1">English</label><br>
+      <input type="checkbox" id="vehicle2" name="vehicle2" value="Russian">
+      <label for="vehicle2"> Russian</label><br>
+      <input type="checkbox" id="vehicle3" name="vehicle3" value="Uzbek">
+      <label for="vehicle3"> Uzbek</label><br><br>
+      <input type="checkbox" id="vehicle3" name="vehicle4" value="Latish">
+      <label for="vehicle4"> Latish</label><br><br>
+
+     <input type="submit" value="Submit">
+     <input type="reset" value="Reset">
+    
+</form>
+</div>
+
+</body>
+</html>
